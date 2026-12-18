@@ -1,0 +1,14 @@
+build/
+tfb_test/build/
+tfb_test/output/
+*.o
+*.dat
+*.stf
+*.mxcr
+*.core
+*.bak
+*.original
+*.before_*
+*.first_build
+*.parser_test
+backup_*/

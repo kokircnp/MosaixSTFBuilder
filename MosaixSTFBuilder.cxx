@@ -566,8 +566,9 @@ void MosaixSTFBuilder::InitTask()
     fSplitMethod = std::stoi(s_splitMethod);
 
 
-    // MOSAIX parser test: output channel disabled.
-    fNumDestination = 0;
+    // MOSAIX STF output channel configuration.
+    fNumDestination = fChannels.count(fOutputChannelName) ? GetNumSubChannels(fOutputChannelName) : 0;
+    LOG(info) << "MOSAIX output destinations: " << fNumDestination;
 
 
     LOG(debug) << " data quality monitoring channels: name = " << fDQMChannelName;
